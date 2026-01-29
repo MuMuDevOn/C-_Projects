@@ -1,0 +1,4 @@
+﻿  8.Game_Engine.cpp
+C:\Users\mutsa\OneDrive\Documents\C++_Projects\8.Game_Engine\8.Game_Engine.cpp(56,23): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\mutsa\OneDrive\Documents\C++_Projects\8.Game_Engine\8.Game_Engine.cpp(119,16): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  8.Game_Engine.vcxproj -> C:\Users\mutsa\OneDrive\Documents\C++_Projects\8.Game_Engine\x64\Debug\8.Game_Engine.exe

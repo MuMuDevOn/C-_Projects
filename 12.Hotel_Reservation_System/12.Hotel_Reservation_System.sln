@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "12.Hotel_Reservation_System", "12.Hotel_Reservation_System.vcxproj", "{408C8436-55FE-44FC-9886-320F58A13F0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Debug|x64.ActiveCfg = Debug|x64
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Debug|x64.Build.0 = Debug|x64
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Debug|x86.ActiveCfg = Debug|Win32
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Debug|x86.Build.0 = Debug|Win32
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Release|x64.ActiveCfg = Release|x64
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Release|x64.Build.0 = Release|x64
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Release|x86.ActiveCfg = Release|Win32
+		{408C8436-55FE-44FC-9886-320F58A13F0B}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {70B64B9C-8A59-48BD-9083-C70F3BA84F66}
+	EndGlobalSection
+EndGlobal

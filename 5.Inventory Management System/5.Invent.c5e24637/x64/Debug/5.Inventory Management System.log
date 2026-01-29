@@ -1,0 +1,4 @@
+﻿  5.Inventory Management System.cpp
+C:\Users\mutsa\OneDrive\Documents\C++_Projects\5.Inventory Management System\5.Inventory Management System.cpp(65,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\mutsa\OneDrive\Documents\C++_Projects\5.Inventory Management System\5.Inventory Management System.cpp(49,6): warning C4101: 'i': unreferenced local variable
+  5.Inventory Management System.vcxproj -> C:\Users\mutsa\OneDrive\Documents\C++_Projects\5.Inventory Management System\x64\Debug\5.Inventory Management System.exe

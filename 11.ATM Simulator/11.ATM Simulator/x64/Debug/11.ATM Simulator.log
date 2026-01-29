@@ -1,0 +1,2 @@
+﻿  11.ATM Simulator.cpp
+C:\Users\mutsa\OneDrive\Documents\C++_Projects\11.ATM Simulator\11.ATM Simulator.cpp(165,26): error C4996: 'ctime': This function or variable may be unsafe. Consider using ctime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.

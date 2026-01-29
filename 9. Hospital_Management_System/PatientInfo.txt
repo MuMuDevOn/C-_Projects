@@ -1,0 +1,10 @@
+
+
+                ||Botswana_Central Hospital ||                 
+                Attending Doctor           || tlwana ||                    
+1 |Name:  Chido |Surname: Makuyana |Age: 21 |Patient condition Excema
+
+
+                ||Ankron Hospital ||                 
+                Attending Doctor           || erus ||                    
+2 |Name:  Semai |Surname: Kembo |Age: 48 |Patient condition flue

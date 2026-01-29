@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\9. Hospital_Management_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C08A9257-75BA-451B-90BA-C8296E710C52}|9. Hospital_Management_System.vcxproj|C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\9. Hospital_Management_System\\9. Hospital_Management_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C08A9257-75BA-451B-90BA-C8296E710C52}|9. Hospital_Management_System.vcxproj|solutionrelative:9. Hospital_Management_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "9. Hospital_Management_System.cpp",
+              "DocumentMoniker": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\9. Hospital_Management_System\\9. Hospital_Management_System.cpp",
+              "RelativeDocumentMoniker": "9. Hospital_Management_System.cpp",
+              "ToolTip": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\9. Hospital_Management_System\\9. Hospital_Management_System.cpp",
+              "RelativeToolTip": "9. Hospital_Management_System.cpp",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAAAJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-17T20:58:29.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

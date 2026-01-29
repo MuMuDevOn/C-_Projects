@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\7.Game_Design\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EB49C58-40D0-4652-AB72-F17A8CEA75A8}|7.Game_Design.vcxproj|C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\7.Game_Design\\7.Game_Design.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3EB49C58-40D0-4652-AB72-F17A8CEA75A8}|7.Game_Design.vcxproj|solutionrelative:7.Game_Design.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "7.Game_Design.cpp",
+              "DocumentMoniker": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\7.Game_Design\\7.Game_Design.cpp",
+              "RelativeDocumentMoniker": "7.Game_Design.cpp",
+              "ToolTip": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\7.Game_Design\\7.Game_Design.cpp",
+              "RelativeToolTip": "7.Game_Design.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-17T18:36:47.385Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

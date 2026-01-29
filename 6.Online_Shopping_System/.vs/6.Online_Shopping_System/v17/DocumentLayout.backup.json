@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\6.Online_Shopping_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3621AEBB-936C-4193-892F-DC6B421364E6}|6.Online_Shopping_System.vcxproj|C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\6.Online_Shopping_System\\6.Online_Shopping_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3621AEBB-936C-4193-892F-DC6B421364E6}|6.Online_Shopping_System.vcxproj|solutionrelative:6.Online_Shopping_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "6.Online_Shopping_System.cpp",
+              "DocumentMoniker": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\6.Online_Shopping_System\\6.Online_Shopping_System.cpp",
+              "RelativeDocumentMoniker": "6.Online_Shopping_System.cpp",
+              "ToolTip": "C:\\Users\\mutsa\\OneDrive\\Documents\\C\u002B\u002B_Projects\\6.Online_Shopping_System\\6.Online_Shopping_System.cpp",
+              "RelativeToolTip": "6.Online_Shopping_System.cpp",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAAAGMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-17T13:02:08.988Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
